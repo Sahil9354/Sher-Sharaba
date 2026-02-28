@@ -56,6 +56,10 @@ Structure & Layout Optimization
 This repository showcases development and enhancement work performed on an existing client project.  
 All branding and proprietary assets belong to their respective owners.
 
+## Note
+This repository is shared for portfolio purposes only.
+Client ownership and confidentiality are respected.
+
 ---
 
 ## 📷 Features Demonstrated
